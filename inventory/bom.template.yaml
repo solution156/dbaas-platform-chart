@@ -1,0 +1,6 @@
+# TEMPLATE ONLY — not an approved BOM. Populate in a separate controlled source.
+schema: 1
+profile: runtime-only
+mirror_registries: []
+images: []
+addon_chart_urls: []

@@ -1,0 +1,10 @@
+# Source validation and examples remain in the source repo, not in the chart.
+.git/
+.gitignore
+.gitlab-ci.yml
+ci/
+fixtures/
+install/
+inventory/
+vendor/
+CUTOVER-COMPARISON.md

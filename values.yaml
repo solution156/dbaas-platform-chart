@@ -1,0 +1,11 @@
+features:
+  operator: true
+  postgresql: true
+  api: false
+  worker: false
+kubeblocks:
+  # PostgreSQL addon belongs to the leaf chart, never operator auto-install.
+  autoInstalledAddons: []
+controlPlane:
+  worker:
+    enabled: false

@@ -1,0 +1,12 @@
+# Override image.registry and clusterDomain with the approved environment values.
+# This replaces the complete versions list (Helm does not merge lists).
+backupAssets:
+  enabled: false
+versions:
+  - major: "17"
+    componentDef: postgresql-17
+    serviceVersion: "17.5.0"
+    minors:
+      - version: "17.5.0"
+        tag: "17.5"
+        isDefault: true

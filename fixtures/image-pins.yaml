@@ -1,0 +1,21 @@
+# TEST FIXTURES ONLY: never pass as candidate BOM.
+runtime-only:
+- registry.invalid/example/dbctl:0.2@sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+- registry.invalid/example/exporter:0.15@sha256:1111111111111111111111111111111111111111111111111111111111111111
+- registry.invalid/example/kubeblocks-tools@sha256:5555555555555555555555555555555555555555555555555555555555555555
+- registry.invalid/example/kubeblocks@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+- registry.invalid/example/pgbouncer:1.19@sha256:2222222222222222222222222222222222222222222222222222222222222222
+- registry.invalid/example/spilo-init:0.2@sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+- registry.invalid/example/spilo:17.5@sha256:3333333333333333333333333333333333333333333333333333333333333333
+postgresql-pilot:
+- registry.invalid/example/api@sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+- registry.invalid/example/dataprotection:1.0.2@sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+- registry.invalid/example/datasafed:0.2.3@sha256:4444444444444444444444444444444444444444444444444444444444444444
+- registry.invalid/example/dbctl:0.2@sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+- registry.invalid/example/exporter:0.15@sha256:1111111111111111111111111111111111111111111111111111111111111111
+- registry.invalid/example/kubeblocks-tools@sha256:5555555555555555555555555555555555555555555555555555555555555555
+- registry.invalid/example/kubeblocks@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+- registry.invalid/example/pgbouncer:1.19@sha256:2222222222222222222222222222222222222222222222222222222222222222
+- registry.invalid/example/spilo-init:0.2@sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+- registry.invalid/example/spilo:17.5@sha256:3333333333333333333333333333333333333333333333333333333333333333
+- registry.invalid/example/worker@sha256:c2d72bd61d4fcbd030b09350e4738743fb6819e342b982aa50276dd18d67e799

@@ -1,0 +1,197 @@
+# Observed upstream tags are mutable; records are evidence, NOT an approved BOM.
+profile: runtime-only
+status: CANDIDATE_BLOCKED_NO_APPROVED_BOM_NO_HARBOR
+required_images:
+- role: kubeblocks-operator
+  value: kubeblocks.image.operatorRef
+  source: apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kubeblocks:1.0.2
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/kubeblocks
+  approved_digest: null
+  source_index_digest: sha256:89f0b726dd3c438af29f372f9a930c52d7943948b39188879007a391427875b0
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:2e91adfae8e904c30c4d676435f70cb5046864fee6b524ca7223b77df2bede96
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:6969930b8317ba996e8d6084a2d45f8127d1de8ffc2c6691f979471ec23591bd
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  registry_evidence: https://apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/v2/apecloud/kubeblocks/manifests/1.0.2
+  observed_utc: '2026-12-08T02:13:28.480374+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: kubeblocks-tools-and-hooks
+  value: kubeblocks.image.tools.ref
+  source: apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/apecloud/kubeblocks-tools:1.0.2
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/kubeblocks-tools
+  approved_digest: null
+  source_index_digest: sha256:52a60316d6ece80cb1440179a7902bad1129a8535c025722486f4f1986d095ea
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:3e4c6f69a7839d927c4a606b154ba7673c88bf07dca3a1ee9dd4134cb2263231
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:c63738f6e6aeb5410d713967c21317a2bb942a658c3d0651c5b053f5e693f66d
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  registry_evidence: https://apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com/v2/apecloud/kubeblocks-tools/manifests/1.0.2
+  observed_utc: '2026-12-08T02:13:28.482650+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: postgresql-spilo-17.5
+  value: postgresql.versions[0].minors[0].tag
+  source: docker.io/apecloud/spilo:17.5
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/spilo
+  approved_digest: null
+  source_index_digest: sha256:30e317d8302405479d94ba6408452d8c245f4b26a826d783344ae09d288d7678
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:c41933036e9cfb6346f3505d0cef10d9ec10d36b534014d936b69a62d08f4d5d
+    manifest_media_type: application/vnd.oci.image.manifest.v1+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:208194f68ed3b417e85033b95f5abb9abb9a5daa872b63c19e19938eafc75197
+    manifest_media_type: application/vnd.oci.image.manifest.v1+json
+    os: linux
+    variant: null
+  registry_evidence: https://registry-1.docker.io/v2/apecloud/spilo/manifests/17.5
+  observed_utc: '2026-12-08T02:13:28.477239+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: postgresql-spilo-init
+  value: postgresql.image.init.tag
+  source: docker.io/apecloud/spilo-init:0.2
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/spilo-init
+  approved_digest: null
+  source_index_digest: sha256:2fbe1c157a6da0af88e3e983c3dd3c02f559890025cfb8b55be2fa66cdab0bca
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:14c2c16079333a0acb72165db5f8884b69abf17b923cc9d80c9fad3c310a29be
+    manifest_media_type: application/vnd.oci.image.manifest.v1+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:bf7f42aa39106e34a37a2cac44519ee081c3af9fe78408042e8a512ee040d4b3
+    manifest_media_type: application/vnd.oci.image.manifest.v1+json
+    os: linux
+    variant: null
+  registry_evidence: https://registry-1.docker.io/v2/apecloud/spilo-init/manifests/0.2
+  observed_utc: '2026-12-08T02:13:28.477890+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: postgresql-dbctl
+  value: postgresql.image.dbctl.tag
+  source: docker.io/apecloud/dbctl:0.2.0
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/dbctl
+  approved_digest: null
+  source_index_digest: sha256:4e503ebc769ea73f1da8b1df1e8fa23036c22d0aea9212ac9d7ef7b7f6165507
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:f8844370a08bee5a062f733e8efcfe0cebaf2337793c805a6793fc700e965c8a
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:ef21c186d0f571d1a14173d52da73e92ef76bd76fd5a0e6c7017704982de4a12
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  registry_evidence: https://registry-1.docker.io/v2/apecloud/dbctl/manifests/0.2.0
+  observed_utc: '2026-12-08T02:13:28.478398+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: postgresql-exporter
+  value: postgresql.metrics.image.tag
+  source: docker.io/apecloud/postgres-exporter:v0.15.0
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/postgres-exporter
+  approved_digest: null
+  source_index_digest: sha256:386b12d19eab2a37d7cd8ca8b4c7491cc7a830d9581f49af6c98a393da9605e6
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:31bdf410910646a05c7edde8d95ab771c9d78fbfbc26b50a52548707496c284d
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:ba7adea9206f9a8c6e745c4e305039aa9b740b00ca2964cd6a04b7e51bc0bf5b
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: v8
+  registry_evidence: https://registry-1.docker.io/v2/apecloud/postgres-exporter/manifests/v0.15.0
+  observed_utc: '2026-12-08T02:13:28.479023+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+- role: postgresql-pgbouncer
+  value: postgresql.pgbouncer.image.tag
+  source: docker.io/apecloud/pgbouncer:1.19.0
+  harbor_destination_suggestion: <HARBOR>/<PROJECT>/pgbouncer
+  approved_digest: null
+  source_index_digest: sha256:c788fda7436d178e6ea94cf7b8fa767005f0ef483edd90b328c560e1935b26b5
+  source_manifest_status: RESOLVED_CONTENT_HASH
+  platforms:
+  - architecture: amd64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:10fb4d49f87fe67848484279aa950c5a0a9dc9b02c8a2e8db63d5c5bd5408e8b
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  - architecture: arm64
+    manifest_bytes_verified: true
+    manifest_digest: sha256:a45741aa3cb06618ce8eb5f40e53d1d09cb4068825c110bd855ec76871ca6fbd
+    manifest_media_type: application/vnd.docker.distribution.manifest.v2+json
+    os: linux
+    variant: null
+  registry_evidence: https://registry-1.docker.io/v2/apecloud/pgbouncer/manifests/1.19.0
+  observed_utc: '2026-12-08T02:13:28.479656+00:00'
+  signature_provenance_status: NOT_VERIFIED
+  harbor_readback_digest: null
+  harbor_status: NOT_CONFIGURED_NOT_READ
+  approval: NOT_APPROVED
+addon_charts_image:
+  required_for_this_render: false
+  note: Existing live Addon CRs could require an image or URL; they were not inspected
+    or removed.
+backup_images:
+  required_for_this_fixture: false
+  note: backupAssets and dataprotection are disabled in runtime-only; backup is outside
+    scope.
+verification_note: Registry index and child bytes were hashed and compared with OCI
+  digest headers. This does not verify source build provenance, signatures, Harbor
+  availability, approval, or image runtime behavior.

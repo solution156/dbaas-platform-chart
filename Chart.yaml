@@ -1,0 +1,11 @@
+apiVersion: v2
+name: dbaas-platform
+version: 0.1.0
+appVersion: "0.1.0"
+description: Local integration of DBaaS components and KubeBlocks
+type: application
+dependencies:
+  - {name: kubeblocks, version: 1.0.3-dbaas.1, condition: features.operator}
+  - {name: postgresql, version: 1.0.2, condition: features.postgresql}
+  - {name: dbaas-control-plane, alias: controlPlane, version: 0.1.1, condition: features.api}
+  - {name: cluster-worker, alias: clusterWorker, version: 0.1.1-dbaas.1, condition: features.worker}

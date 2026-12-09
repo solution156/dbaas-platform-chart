@@ -1,0 +1,6 @@
+Release Information:
+  Commit ID: "c5b42d806fb9866ae9c3f4c4d17d6d6a4a784254"
+  Commit Time: "2025-02-08 15:32:14 +0800"
+  Release Branch: "v1.0.2"
+  Release Time:  "2026-02-11 16:30:22 +0800"
+  Enterprise: "false"

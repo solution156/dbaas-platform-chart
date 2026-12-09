@@ -1,0 +1,18 @@
+image: ""
+imagePullSecret: ""
+api:
+  replicas: 1
+  dbSecret: "" # dsn required; optionally include ca.crt in this same Secret
+  tlsSecret: ""
+  cursorSecret: "" # name of an existing Secret with the cursor-key item
+  issuer: ""
+  audience: ""
+  oidcCASecret: ""
+worker:
+  enabled: true # default retains the legacy worker until an explicit cutover
+  dbSecret: "" # dsn required; optionally include ca.crt in this same Secret
+  clusterId: ""
+  namespaces: []
+resources:
+  requests: {cpu: 100m, memory: 64Mi}
+  limits: {cpu: "1", memory: 256Mi}

@@ -1,0 +1,8 @@
+apiVersion: v2
+appVersion: 0.1.0
+description: A Library Helm chart used for building the foundation of common utilities
+  for KubeBlocks Addons, including various common script tools, configuration template
+  definitions, etc.
+name: kblib
+type: library
+version: 0.1.0

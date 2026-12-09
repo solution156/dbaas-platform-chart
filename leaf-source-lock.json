@@ -1,0 +1,765 @@
+{
+  "files": {
+    "charts/cluster-worker/Chart.yaml": {
+      "executable": false,
+      "sha256": "e22b6c6c1875fea441083ecc1ed069ad03f37c8997db4639485e125466e9a121"
+    },
+    "charts/cluster-worker/README.md": {
+      "executable": false,
+      "sha256": "72378209756b5405c2f6e9d54289c902c5e0c8eb6a28cd03a44214d0f8301ab3"
+    },
+    "charts/cluster-worker/templates/worker.yaml": {
+      "executable": false,
+      "sha256": "5a96bacf10e81107171733c9f0d45de1a2cbdb940b9aabd66ab27631598db989"
+    },
+    "charts/cluster-worker/values.schema.json": {
+      "executable": false,
+      "sha256": "46efdaba35cb421ba6851a6800c34d75f764edc14b994875e1c93dde0c8e2e4d"
+    },
+    "charts/cluster-worker/values.yaml": {
+      "executable": false,
+      "sha256": "c3dd99e1a09adeba4e58670d37afd4c100195cdac48e2b055385d29aa6cbaf0b"
+    },
+    "charts/dbaas-control-plane/Chart.yaml": {
+      "executable": false,
+      "sha256": "160efb19e40eab4005dab044baa7c333c511ea3a4acaf866184bba574d28faff"
+    },
+    "charts/dbaas-control-plane/templates/workloads.yaml": {
+      "executable": false,
+      "sha256": "c171815bad18502a11cfd4e3d8d2bc585711c7587700e3f64ff5885641a59cf5"
+    },
+    "charts/dbaas-control-plane/values.yaml": {
+      "executable": false,
+      "sha256": "c7038674fc28d4c2951420ab578673bf8adb8a9b42c451cb735396e3c64b1fc6"
+    },
+    "charts/kubeblocks/.helmignore": {
+      "executable": false,
+      "sha256": "1ae7a70338bfac969c7e4138eee91f7de70ec1c02bf8deea347bc3432846eaa2"
+    },
+    "charts/kubeblocks/Chart.lock": {
+      "executable": false,
+      "sha256": "0ebe11b0f4d1a72990fca0da0dc7a04a661d73a93f410ed31b6ded18a6bd8a5b"
+    },
+    "charts/kubeblocks/Chart.yaml": {
+      "executable": false,
+      "sha256": "4a7a9b41d132b3a58640de3a53f5671f89c48c10b3e42e520c4169fafc6a0fc4"
+    },
+    "charts/kubeblocks/ci/ci-values.yaml": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "charts/kubeblocks/config/rbac/role.yaml": {
+      "executable": false,
+      "sha256": "78bdd0a941c36591be20b97d8d1b42cc5a6bf3976b34e2314ca2208538c0f65c"
+    },
+    "charts/kubeblocks/scripts/change_kb_release.sh": {
+      "executable": false,
+      "sha256": "4d13d5638ccdeede2a34aad58043b30e222d2cb92f3646fd6449af24174ef91b"
+    },
+    "charts/kubeblocks/scripts/post_install_1.0_addon.sh": {
+      "executable": false,
+      "sha256": "0bc8b39722b8925669339e8511d7ea6e0bccc2ca6887feb63fd23e522aad37be"
+    },
+    "charts/kubeblocks/scripts/pre_install_1.0_addon.sh": {
+      "executable": false,
+      "sha256": "34c467758fbd97022529f11160ecf091c4ba8458a5832065e008da69227f1c5f"
+    },
+    "charts/kubeblocks/templates/NOTES.txt": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "charts/kubeblocks/templates/_addon.tpl": {
+      "executable": false,
+      "sha256": "e207dc6e861c2aca6ef5266ee8f44f2ced241cdf8e8488e4b1e86cc3aacb6603"
+    },
+    "charts/kubeblocks/templates/_dataprotection.tpl": {
+      "executable": false,
+      "sha256": "92e07d666f44edbc17f7464992950f5c06e65318c2314be9b7f4c806e95e246b"
+    },
+    "charts/kubeblocks/templates/_helpers.tpl": {
+      "executable": false,
+      "sha256": "8c67456db6e384612f03e6fe4f11c5c5abbda3eb7e42e08d2301c0f30c6c6e13"
+    },
+    "charts/kubeblocks/templates/addons/apecloud-mysql-addon.yaml": {
+      "executable": false,
+      "sha256": "ccee35e88beeedd406830848b612993417b32a9cbe5ca0bdac695818c0b8f035"
+    },
+    "charts/kubeblocks/templates/addons/etcd-addon.yaml": {
+      "executable": false,
+      "sha256": "6c9033e458489d9640c229f58d395c1c309afc376e784450a254105b5408d70d"
+    },
+    "charts/kubeblocks/templates/addons/kafka-addon.yaml": {
+      "executable": false,
+      "sha256": "9a8e5267be325cfe9bdc01d232582172d21a69124337194a2c7229410da8a59e"
+    },
+    "charts/kubeblocks/templates/addons/mongodb-addon.yaml": {
+      "executable": false,
+      "sha256": "841baf363e8c85386d83aa327a0429a5d7a5760c2a94738c5043459cc08af1be"
+    },
+    "charts/kubeblocks/templates/addons/mysql-addon.yaml": {
+      "executable": false,
+      "sha256": "6dc2ad3352968eb3dc54036a243ab1a21628e044f93e77f2f98c80874c2cb0be"
+    },
+    "charts/kubeblocks/templates/addons/postgresql-addon.yaml": {
+      "executable": false,
+      "sha256": "92034ead01bc121de5de9748110f8b15678d2bf5553ad5e3fbd7e80c99c491cf"
+    },
+    "charts/kubeblocks/templates/addons/qdrant-addon.yaml": {
+      "executable": false,
+      "sha256": "987c20ebec5d21c848f2692751d897fa20706c0aabdcb46bb4aff0e0af48555b"
+    },
+    "charts/kubeblocks/templates/addons/rabbitmq-addon.yaml": {
+      "executable": false,
+      "sha256": "760a8a739a60474532dd58e497d194cf8a4ace16807de05181e57e6f769e1605"
+    },
+    "charts/kubeblocks/templates/addons/redis-addon.yaml": {
+      "executable": false,
+      "sha256": "23dad363ae4f227a187c59a2f6f147e9366b84ff6870afb41a4bb0d8cf78fb66"
+    },
+    "charts/kubeblocks/templates/admission/webhookconfiguration.yaml": {
+      "executable": false,
+      "sha256": "c0db708865cea160ee69f4af3460374de49136cfc8156b2907a2052039e0bd14"
+    },
+    "charts/kubeblocks/templates/backuprepo.yaml": {
+      "executable": false,
+      "sha256": "ff73245464ebcc7181a9a479c8b946b47f8b034f910631805391151a2e3cbcd4"
+    },
+    "charts/kubeblocks/templates/configmap.yaml": {
+      "executable": false,
+      "sha256": "f970b32f07f5416f0e1c72d7b6d60a68309120de6129455bffcc6e7d954a9976"
+    },
+    "charts/kubeblocks/templates/conversion-patch-hook.yaml": {
+      "executable": false,
+      "sha256": "f02e37be1e56137f8e74699961ecc95267ed5361621540b53d871d858052fbb2"
+    },
+    "charts/kubeblocks/templates/dataprotection.yaml": {
+      "executable": false,
+      "sha256": "153969194248c26aa1e2a646edc90245afbd9d8cd9ba5f5d5af74ba3134d331c"
+    },
+    "charts/kubeblocks/templates/deployment.yaml": {
+      "executable": false,
+      "sha256": "991d8dbcd50f77cbf4d1c58796807a295cebb8fbf3041a48652e1ecd04e0cf99"
+    },
+    "charts/kubeblocks/templates/hpa.yaml": {
+      "executable": false,
+      "sha256": "582a4a435b53833fa9a3821f07d2b4c6f1dd6add285ebd156317d158f386ba0a"
+    },
+    "charts/kubeblocks/templates/i18n-configmap.yaml": {
+      "executable": false,
+      "sha256": "4cc436732900f2ca8de5efeb5c6d6ba3f6300a2077668dac59d53c70e68c4c2d"
+    },
+    "charts/kubeblocks/templates/kubeblocks-upgrade-hook.yaml": {
+      "executable": false,
+      "sha256": "ce3288750ef88b11c548b97a42f1719df881cb01cfcee64c654dc427d6438df1"
+    },
+    "charts/kubeblocks/templates/poddisruptionbudget.yaml": {
+      "executable": false,
+      "sha256": "cd653c1294898e79a9eb679ffc48ea6fff235a2b2a9303a0e6327321c41e9c6d"
+    },
+    "charts/kubeblocks/templates/pre-delete-addon-job.yaml": {
+      "executable": false,
+      "sha256": "79817a6e5e1cb7127e9dc7e344685e050fdc8f70810852e60640a37341edfed2"
+    },
+    "charts/kubeblocks/templates/rbac/apps_cluster_editor_role.yaml": {
+      "executable": false,
+      "sha256": "43ca1243bd68e33d76c59ede42092ee0168ce16cceeeec140007342cf6c5989d"
+    },
+    "charts/kubeblocks/templates/rbac/apps_clusterdefinition_editor_role.yaml": {
+      "executable": false,
+      "sha256": "0d2b751aa4cafef310f4a07cc60632db5fc2be884efef87d7ddc3504e0953b83"
+    },
+    "charts/kubeblocks/templates/rbac/apps_configconstraint_editor_role.yaml": {
+      "executable": false,
+      "sha256": "6604cd097deec80a36a030f674fce4ce3d6e047ac904b9a257cae02ae6396774"
+    },
+    "charts/kubeblocks/templates/rbac/apps_sidecardefinition_editor_role.yaml": {
+      "executable": false,
+      "sha256": "872e4879dcd5e1b264f33dde8451018248e237d89833a21f1983c5c287197a1d"
+    },
+    "charts/kubeblocks/templates/rbac/auth_proxy_client_clusterrole.yaml": {
+      "executable": false,
+      "sha256": "7a4e9bf2dec8a50cd6c9d8d8f84296cab3677abda3896a94932e2492fe22d15b"
+    },
+    "charts/kubeblocks/templates/rbac/auth_proxy_role.yaml": {
+      "executable": false,
+      "sha256": "9337bd51aeb5938d62e0f670b562d724d42f8b4e70d79063cf9608f680bede8e"
+    },
+    "charts/kubeblocks/templates/rbac/auth_proxy_role_binding.yaml": {
+      "executable": false,
+      "sha256": "64b7b62720d992e95787f81638bc3b82497a51536ef52619ae2a59a679bccb58"
+    },
+    "charts/kubeblocks/templates/rbac/cluster_pod_required_role.yaml": {
+      "executable": false,
+      "sha256": "71a8e0d1721e3ad707c2850f5bcb1fdd3210a10e7fe3df684143cfd9a4eabc28"
+    },
+    "charts/kubeblocks/templates/rbac/clusterrole.yaml": {
+      "executable": false,
+      "sha256": "4c145916af815f2774a5f11e63b6694de9e986b3d42588d0dab3b6099149c16d"
+    },
+    "charts/kubeblocks/templates/rbac/clusterrole_binding.yaml": {
+      "executable": false,
+      "sha256": "6200a1049a572c0df542e43152444544d11f85cb56a3b5486b93dadd6164c3d2"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_backup_editor_role.yaml": {
+      "executable": false,
+      "sha256": "51d28146870b2f546e6adcb9c1732bb9592ba4fefbce91385c174417ab78dc6a"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_backuppolicy_editor_role.yaml": {
+      "executable": false,
+      "sha256": "9639487ea03757a032fbca4eefcbcd6f8657e3e1a7b41786cdaefb5937c352a2"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_backuppolicytemplate_role.yaml": {
+      "executable": false,
+      "sha256": "89d0ec14de42646ca0db6953f06c235024de400da83f44ad0f646fd73069d7ae"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_exec_worker_clusterrole.yaml": {
+      "executable": false,
+      "sha256": "717b0159fac3c64511903cd323ce43da0ed682e07549bd6626a0ee914302c648"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_exec_worker_clusterrolebinding.yaml": {
+      "executable": false,
+      "sha256": "a731c7fbe8de9bf12fc9386f20d3bda854a0b6a00d6582f9852ffbe53be1aece"
+    },
+    "charts/kubeblocks/templates/rbac/dataprotection_restore_editor_role.yaml": {
+      "executable": false,
+      "sha256": "2f31ed5f04d490e045d0ea9f29ff226fdb9f1c1d10a68b1257d8fb7b64ef8ff2"
+    },
+    "charts/kubeblocks/templates/rbac/experimental_nodecountscaler_editor_role.yaml": {
+      "executable": false,
+      "sha256": "c079a44904656e7980306262557aea43f00d7df1798963f3048b7eff927ed641"
+    },
+    "charts/kubeblocks/templates/rbac/extensions_addon_editor_role.yaml": {
+      "executable": false,
+      "sha256": "e58ce30298978b64984a082b54d64c4eb35c613d5b5e0a5022de84c28fcc7b69"
+    },
+    "charts/kubeblocks/templates/rbac/leader_election_role.yaml": {
+      "executable": false,
+      "sha256": "1873abe465c45cf7e5acd8af6e1e81da88c2e772f989c6b300fe6a9e1d7ccc3f"
+    },
+    "charts/kubeblocks/templates/rbac/leader_election_role_binding.yaml": {
+      "executable": false,
+      "sha256": "10a210cb2aaa0fe5146d9f2256647089b890adc2a3f9668a147893eb2bcde4a2"
+    },
+    "charts/kubeblocks/templates/rbac/operations_opsdefinition_role.yaml": {
+      "executable": false,
+      "sha256": "f82fab3d8865186dde5c11791484288dd2cf215f11632e933842e3607d3519ef"
+    },
+    "charts/kubeblocks/templates/rbac/operations_opsrequest_role.yaml": {
+      "executable": false,
+      "sha256": "a930840a1bda722021bf21248ca0f32b04c1fdfe51607a0d4f6876fc2073473d"
+    },
+    "charts/kubeblocks/templates/rbac/parameters_componentparameter_role.yaml": {
+      "executable": false,
+      "sha256": "368158871e825bbbf742505adc775d6fcffd9e5d740d5b668079044689bd910b"
+    },
+    "charts/kubeblocks/templates/rbac/parameters_paramconfigrenderer_role.yaml": {
+      "executable": false,
+      "sha256": "c5c5782dcb8fe841b356f10607fbef524bd02a6c3920e602cd740ccba0f81b9a"
+    },
+    "charts/kubeblocks/templates/rbac/parameters_parameter_role.yaml": {
+      "executable": false,
+      "sha256": "8f2b1b43c4fa6a44ecf5856b3786728e7106c4097a54d02a20847006a61dfeb9"
+    },
+    "charts/kubeblocks/templates/rbac/parameters_parametersdefinition_role.yaml": {
+      "executable": false,
+      "sha256": "6efdb871485a1d2f4581f28afc0a47f2ba9f9bb9e35f93c99d16999c7a2c9502"
+    },
+    "charts/kubeblocks/templates/rbac/rbac_manager_additaional_role.yaml": {
+      "executable": false,
+      "sha256": "60d0fd483643355a301c84694d4cf1cf4ead4c6d2065767a06ec714d70c77014"
+    },
+    "charts/kubeblocks/templates/rbac/rbac_manager_role.yaml": {
+      "executable": false,
+      "sha256": "43cd095c8d59a8ebef33a988b8426b3eb828f765932163627c98483abdc50999"
+    },
+    "charts/kubeblocks/templates/rbac/rbac_role.yaml": {
+      "executable": false,
+      "sha256": "2fca5abfb4630aa7445660ef6878e9e87f1d04804c58b0a250218afd61a935bd"
+    },
+    "charts/kubeblocks/templates/rbac/shardingdefinition_editor_role.yaml": {
+      "executable": false,
+      "sha256": "5fcef14b3dd145bb3a9ac0dfa259cb0e76c7430b208add7ca28a04d75d3d4ab4"
+    },
+    "charts/kubeblocks/templates/rbac/workloads_instanceset_editor_role.yaml": {
+      "executable": false,
+      "sha256": "ea6d77fe94cc2e51fb543ecc5c77641c9c16a7469e77a3bd1e19e8de6bfcd68e"
+    },
+    "charts/kubeblocks/templates/secret.yaml": {
+      "executable": false,
+      "sha256": "74f80f7537e6a77bdaa143c8d7a912f2b5acf0f7744e0914e2c429709ae92a5a"
+    },
+    "charts/kubeblocks/templates/service.yaml": {
+      "executable": false,
+      "sha256": "8c8abc734333758383305673eafe05589acc5013aeb697c50f2af01b542c0f22"
+    },
+    "charts/kubeblocks/templates/serviceaccount.yaml": {
+      "executable": false,
+      "sha256": "d52cebf602b02ead7b03da9359417d6382990a29d8dd634dd560725e0b328d5a"
+    },
+    "charts/kubeblocks/templates/storageclass.yaml": {
+      "executable": false,
+      "sha256": "d07faca1146c895bc00ea4f987b9e20251662383d32e4bdb66b952f75a9fcff4"
+    },
+    "charts/kubeblocks/templates/storageprovider/azureblob.yaml": {
+      "executable": false,
+      "sha256": "7bd7c03bf0f697d73c9de1a760b6001d28def65d53acb1e86f006efc28813680"
+    },
+    "charts/kubeblocks/templates/storageprovider/cos.yaml": {
+      "executable": false,
+      "sha256": "f6f34128bd7df8206debcdc6a27a22d049cf6e57343a01d80062cafb9a5cf695"
+    },
+    "charts/kubeblocks/templates/storageprovider/ftp.yaml": {
+      "executable": false,
+      "sha256": "2e3251cadc88dc64862d3f8983110cb0d6c29891473cd892f75367f275f1980d"
+    },
+    "charts/kubeblocks/templates/storageprovider/gcs-s3comp.yaml": {
+      "executable": false,
+      "sha256": "02178fbfec22e21da770a61ac1e7d30f92db7e20de2b48acd6984bf400aec86d"
+    },
+    "charts/kubeblocks/templates/storageprovider/minio.yaml": {
+      "executable": false,
+      "sha256": "1c6c79370c89c8284f9a97e1377c55bdb5add8ccde3b50e871dc72697391a318"
+    },
+    "charts/kubeblocks/templates/storageprovider/nfs.yaml": {
+      "executable": false,
+      "sha256": "7c029dbd229c04cb218c4fea1199a2a20adea4219153cbf3694cadcf24a0b106"
+    },
+    "charts/kubeblocks/templates/storageprovider/obs.yaml": {
+      "executable": false,
+      "sha256": "bbc1cae4fa7cf8696516ad0a621b020eb5164a652267981440993064e751adee"
+    },
+    "charts/kubeblocks/templates/storageprovider/oss.yaml": {
+      "executable": false,
+      "sha256": "9c70a3910f4cc6716ce47318c1f83f6bc62619864e76eef7d6772d0fabc60cf6"
+    },
+    "charts/kubeblocks/templates/storageprovider/pvc.yaml": {
+      "executable": false,
+      "sha256": "cd83950e14d44eff81e130b0f7f02094f5db6fc4e472a69b0ede80ce8edefffc"
+    },
+    "charts/kubeblocks/templates/storageprovider/s3-compatible.yaml": {
+      "executable": false,
+      "sha256": "97cf9ec293cdcd6f7b5eb5eec85c2b699e9885eb8b01d22bfe67ada7d4c64920"
+    },
+    "charts/kubeblocks/templates/storageprovider/s3.yaml": {
+      "executable": false,
+      "sha256": "85fe00971e4d63ae02205a0cc4ca9dea94a91f3afc60e545f6b79706ec003e7d"
+    },
+    "charts/kubeblocks/values-talos-dev.yaml": {
+      "executable": false,
+      "sha256": "9be3fa11722dc63bc0e0bf55bf5749206e2b04d7e3d815adf25adacf5e5fbe85"
+    },
+    "charts/kubeblocks/values.yaml": {
+      "executable": false,
+      "sha256": "2d9bbea4c672c6fed5053a415261d1a496fb17daa0de7e4db315c326f8896014"
+    },
+    "charts/postgresql/.helmignore": {
+      "executable": false,
+      "sha256": "bb987e6a8ef45a99255d1d632812482d5f0f3255ea841520b4d90342df5fe2b3"
+    },
+    "charts/postgresql/Chart.lock": {
+      "executable": false,
+      "sha256": "d333e9fcd9d4b71b5f980424dfb29d76ec15b826b494cfcaf2eadd3f5b3aa739"
+    },
+    "charts/postgresql/Chart.yaml": {
+      "executable": false,
+      "sha256": "457528e71cfd827b15abf3ab6dc57ae18b18f89b77b43f8c82e7481a42942bad"
+    },
+    "charts/postgresql/README.md": {
+      "executable": false,
+      "sha256": "e8b28674a0b7c32ee25682fb841c1d8cecaae235804e4996f8d250fbb324d27a"
+    },
+    "charts/postgresql/charts/kblib/.helmignore": {
+      "executable": false,
+      "sha256": "bb987e6a8ef45a99255d1d632812482d5f0f3255ea841520b4d90342df5fe2b3"
+    },
+    "charts/postgresql/charts/kblib/Chart.yaml": {
+      "executable": false,
+      "sha256": "d6b22f55cd312870621b057d92645555a3cd5647682b23313f21fbee74f72f38"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/libcommons_spec.sh": {
+      "executable": false,
+      "sha256": "162c72ab08182a18af219a72419c538370eb4c13444821a00fc9aaf8a40fc650"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/libcompvars_spec.sh": {
+      "executable": false,
+      "sha256": "bc8a234e25dec9097aef2d51fc0f4420f11af7ca0d95189979f309323260b75f"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/libenvs_spec.sh": {
+      "executable": false,
+      "sha256": "f882f19cf51a4de4704203dc1e7ebbc3805302d29427ff41db570d993f8f0d54"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/libpods_spec.sh": {
+      "executable": false,
+      "sha256": "765f3d519eb590e89302eeb92243b1cae663971b87c2267547b553fddb06cce9"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/libstrings_spec.sh": {
+      "executable": false,
+      "sha256": "637e13e6f433fd59b7e937682e0387b895dea64e8bd99ccab2639c9e4e32f26e"
+    },
+    "charts/postgresql/charts/kblib/scripts-ut-spec/utils.sh": {
+      "executable": false,
+      "sha256": "c2c8316ed7d7d65d630b5336dc72fdc868292f846c4729bcc142495b11b7af75"
+    },
+    "charts/postgresql/charts/kblib/templates/NOTES.txt": {
+      "executable": false,
+      "sha256": "4032ec93aee48c793a88f1c155e109e6fc2aa3bfe467ded3b020db7992a6a1b6"
+    },
+    "charts/postgresql/charts/kblib/templates/_common.tpl": {
+      "executable": false,
+      "sha256": "e6032ba4448a7fd7860e44a76d85ae524e9cd0f4f4865e5eb49d136a1991dd64"
+    },
+    "charts/postgresql/charts/kblib/templates/_libcommons.tpl": {
+      "executable": false,
+      "sha256": "495be6b86bc4d2dcb45a2797148fa4645a8036c9b508e20984e79974b99b17a5"
+    },
+    "charts/postgresql/charts/kblib/templates/_libcompvars.tpl": {
+      "executable": false,
+      "sha256": "5bde8fb0c7d891431da74b486496f3fda39bcddb574fa86ddb8ce832ea2b0bd8"
+    },
+    "charts/postgresql/charts/kblib/templates/_libenvs.tpl": {
+      "executable": false,
+      "sha256": "3b5e2b90285bb1d55c085acebb6f800a65fe02d10aae11cb0cca485f337790c1"
+    },
+    "charts/postgresql/charts/kblib/templates/_liblogs.tpl": {
+      "executable": false,
+      "sha256": "90e01259c32e573409572e196a10b6ee146fde0e9aa3ac7c74e362bec991a5a6"
+    },
+    "charts/postgresql/charts/kblib/templates/_libpods.tpl": {
+      "executable": false,
+      "sha256": "19c261ef6c87a29e8c4dd017976557cfbe5c106e8cbc6bcce10515b48f8464e6"
+    },
+    "charts/postgresql/charts/kblib/templates/_libstrings.tpl": {
+      "executable": false,
+      "sha256": "7f21216a98f95db4ef035685021a54aeab30be7644f1a62060d1efcb2da73650"
+    },
+    "charts/postgresql/charts/kblib/templates/_libututils.tpl": {
+      "executable": false,
+      "sha256": "f5515c463e8b6d1ab3bff5777894435fba7ad721afb32dfab1801d7f74436ae5"
+    },
+    "charts/postgresql/charts/kblib/values.yaml": {
+      "executable": false,
+      "sha256": "65319bd5490f2bdcaab78867703b2cd647ba55d813f0b1892eb3ba65c99d427a"
+    },
+    "charts/postgresql/config/patroni-yaml.tpl": {
+      "executable": false,
+      "sha256": "972ee8e2c865c5601b1fd9c82ca551d7663701e8209b99b172f90197239ed235"
+    },
+    "charts/postgresql/config/pg12-config-constraint.cue": {
+      "executable": false,
+      "sha256": "6f806294930fb2a51903321bed6e6f1794f0acfa76c8dc809b2eae14fae30b9d"
+    },
+    "charts/postgresql/config/pg12-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg12-config.tpl": {
+      "executable": false,
+      "sha256": "fd6d07144d25127071f0975bcefbffabc1a5ea1617902810ffc34e9509fcef72"
+    },
+    "charts/postgresql/config/pg14-config-constraint.cue": {
+      "executable": false,
+      "sha256": "9013bd9cbd7e94ed01c40c247ceee0d54d85eb1349e1ca59adda8ea957467ead"
+    },
+    "charts/postgresql/config/pg14-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg14-config.tpl": {
+      "executable": false,
+      "sha256": "2d6b7ebe75298430c3e063a1db903abd9660ca165bd31c5e648acc26cce1e7ea"
+    },
+    "charts/postgresql/config/pg15-config-constraint.cue": {
+      "executable": false,
+      "sha256": "9013bd9cbd7e94ed01c40c247ceee0d54d85eb1349e1ca59adda8ea957467ead"
+    },
+    "charts/postgresql/config/pg15-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg15-config.tpl": {
+      "executable": false,
+      "sha256": "200afa508180ce85dacde474640e4d60b44fbe2b38def77316e51699306bc898"
+    },
+    "charts/postgresql/config/pg16-config-constraint.cue": {
+      "executable": false,
+      "sha256": "9618f46c175815c9f82dbdabfcc0d8b730b7f83d208a16ec6438a892d12441c8"
+    },
+    "charts/postgresql/config/pg16-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg16-config.tpl": {
+      "executable": false,
+      "sha256": "f8cd079865a86ee4f2c5b9f897d408d65766bb37b47f09ead6f8a7e5022250c6"
+    },
+    "charts/postgresql/config/pg17-config-constraint.cue": {
+      "executable": false,
+      "sha256": "bdd2e4c1c70bf739bdb56b0c651837f07e23ac91fe365e83eb77d4ba335be8c3"
+    },
+    "charts/postgresql/config/pg17-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg17-config.tpl": {
+      "executable": false,
+      "sha256": "2247712b8443bb4e6072a486bddb8b41abeee2be87a387e72d2411372c992d23"
+    },
+    "charts/postgresql/config/pg18-config-constraint.cue": {
+      "executable": false,
+      "sha256": "5fd2797ccf5a233ee9fa8c09444c9f922ccda31584a0c1ad8940630b24a39025"
+    },
+    "charts/postgresql/config/pg18-config-effect-scope.yaml": {
+      "executable": false,
+      "sha256": "fd53903ecedf5de9c0f10f950b1dfb1104acd2e3a8a0acd15ae9c0d6cc008f20"
+    },
+    "charts/postgresql/config/pg18-config.tpl": {
+      "executable": false,
+      "sha256": "2177c3764319e45ada108703ef6236b70f51ca8d9d3ec26a376c9c314fe025fc"
+    },
+    "charts/postgresql/config/pgbouncer-ini.tpl": {
+      "executable": false,
+      "sha256": "799e221a95d3cc20660a33ef74b6d5b5bcbbcc9276ce26ce636ad9112ba18433"
+    },
+    "charts/postgresql/dashboards/postgresql.json": {
+      "executable": false,
+      "sha256": "24e5f26ba589500d98fb231724105b9728f14234b3bd65c695ba2eb36f72ca52"
+    },
+    "charts/postgresql/dataprotection/backup-info-collector.sh": {
+      "executable": false,
+      "sha256": "b475e970b01a41451b217cb0966557a1a3e9cf96f10d968c93f53f49d734696f"
+    },
+    "charts/postgresql/dataprotection/common-scripts.sh": {
+      "executable": false,
+      "sha256": "b0ec3435f2e3fe355e0e534c8d7805cda6f0b15c6cd053db3fb5e373c4392be3"
+    },
+    "charts/postgresql/dataprotection/pg-basebackup-backup.sh": {
+      "executable": false,
+      "sha256": "0086602e7064c1f361350ce026c5479a4e6058cdfc6b055a107422a4853a7c98"
+    },
+    "charts/postgresql/dataprotection/pg-basebackup-restore.sh": {
+      "executable": false,
+      "sha256": "0db1f898a208400cb1a0d2be4c0b623c03a276574b22d8e1c97fa816e19622f6"
+    },
+    "charts/postgresql/dataprotection/postgresql-fetch-wal-log.sh": {
+      "executable": false,
+      "sha256": "f40c0dd622bf7cb03045857e84dd20e93ac4803909d98d119682fadb9e0b47c1"
+    },
+    "charts/postgresql/dataprotection/postgresql-pitr-backup.sh": {
+      "executable": false,
+      "sha256": "e0c948b70569fd6d25de29265b2b961816a3315d6bc4c0d15699ac49dc3178c9"
+    },
+    "charts/postgresql/dataprotection/postgresql-pitr-restore.sh": {
+      "executable": false,
+      "sha256": "9469ec210fead4047a3c8c8aec142cc3f528f4dcd68abfc851893a244600a98b"
+    },
+    "charts/postgresql/dataprotection/wal-g-archive-delete.sh": {
+      "executable": false,
+      "sha256": "b79fbd7ee708923bc6cfba01cf69ec6120241cebd3b6a3c64086e27eac7e1189"
+    },
+    "charts/postgresql/dataprotection/wal-g-archive-restore.sh": {
+      "executable": false,
+      "sha256": "4bffde21ad181e133900e4c3212fb74cfdd46d8ea756da09d28280a7cbcf2dbe"
+    },
+    "charts/postgresql/dataprotection/wal-g-archive.sh": {
+      "executable": false,
+      "sha256": "549bed852bab378f39a18e44670b0e3977e4eb4d8088fdd39c0d4271ab5590df"
+    },
+    "charts/postgresql/dataprotection/wal-g-backup.sh": {
+      "executable": false,
+      "sha256": "0cef21636f641f1d38682aac0a369e2f25ca15234606647613df807396102fbb"
+    },
+    "charts/postgresql/dataprotection/wal-g-delete.sh": {
+      "executable": false,
+      "sha256": "d7ed2e299ab6a17b610adee937fca81d697e9c1e7683dc1848dc50a020c4dfc3"
+    },
+    "charts/postgresql/dataprotection/wal-g-incremental-backup.sh": {
+      "executable": false,
+      "sha256": "a6a3577c4c620f1a4f446f71085a2353b283ac8ce26ada3fcf85d21148a01e88"
+    },
+    "charts/postgresql/dataprotection/wal-g-restore.sh": {
+      "executable": false,
+      "sha256": "e82a87057fd954b7c9b04b8f709812dfaf0664ff103ab43b9fc89e99a801ce76"
+    },
+    "charts/postgresql/metrics/pg12-metrics.yaml": {
+      "executable": false,
+      "sha256": "dabf0e23504793ff19720abaf7cd433ca08396b656eaa55c487b14efcb35c2a6"
+    },
+    "charts/postgresql/metrics/pg14-metrics.yaml": {
+      "executable": false,
+      "sha256": "3912764df68fffb4ba6dddd969e91de8941e52fef357c79101805d6cdcae743f"
+    },
+    "charts/postgresql/metrics/pg15-metrics.yaml": {
+      "executable": false,
+      "sha256": "3912764df68fffb4ba6dddd969e91de8941e52fef357c79101805d6cdcae743f"
+    },
+    "charts/postgresql/metrics/pg16-metrics.yaml": {
+      "executable": false,
+      "sha256": "3912764df68fffb4ba6dddd969e91de8941e52fef357c79101805d6cdcae743f"
+    },
+    "charts/postgresql/metrics/pg17-metrics.yaml": {
+      "executable": false,
+      "sha256": "3912764df68fffb4ba6dddd969e91de8941e52fef357c79101805d6cdcae743f"
+    },
+    "charts/postgresql/metrics/pg18-metrics.yaml": {
+      "executable": false,
+      "sha256": "3912764df68fffb4ba6dddd969e91de8941e52fef357c79101805d6cdcae743f"
+    },
+    "charts/postgresql/releases_notes.yaml": {
+      "executable": false,
+      "sha256": "28ba5708f430f77ca702688c3134eb4cbd7a671cac555f5e24e0d0dae3d901f2"
+    },
+    "charts/postgresql/reloader/patroni-parameter.yaml": {
+      "executable": false,
+      "sha256": "ab7589074dd9b6fd9722be0470697a7b8054f92b352458d3b6511aa10d78bd47"
+    },
+    "charts/postgresql/reloader/restart-parameter.yaml": {
+      "executable": false,
+      "sha256": "737a810036a123c5bbbf95294afdd4b4570a8a280df158c7e1ae85f6bf1d57e0"
+    },
+    "charts/postgresql/reloader/update-parameter.sh": {
+      "executable": false,
+      "sha256": "a693db186fc7eef65a9aaa77b70920898a84644bd6241dbcf38a4aabc72f2c98"
+    },
+    "charts/postgresql/scripts-ut-spec/postgres_pre_setup_spec.sh": {
+      "executable": false,
+      "sha256": "5cae6f124b5a15764d9577601c9bb5564aecf34b0f516045221a8c14cf5f2b41"
+    },
+    "charts/postgresql/scripts-ut-spec/postgres_setup_spec.sh": {
+      "executable": false,
+      "sha256": "38eb40a5212f9793da7fd50a18f34cb7301e54466473659a1102d223c51b5176"
+    },
+    "charts/postgresql/scripts-ut-spec/switchover_spec.sh": {
+      "executable": false,
+      "sha256": "8aaa9fd0b61bd94ccd76086ff68e0ade1a0c56e8e0b16b8cd169e2b117e6d0fc"
+    },
+    "charts/postgresql/scripts-ut-spec/utils.sh": {
+      "executable": false,
+      "sha256": "207c69913cdd7c2d72b627287f2419221fcaa64e87ee02a55effb25b449ca857"
+    },
+    "charts/postgresql/scripts/generate_patroni_yaml.py": {
+      "executable": false,
+      "sha256": "89b937a29530f4c9f750f18359cd2ad8ca114ddd5f696a4d0e96390c7d683282"
+    },
+    "charts/postgresql/scripts/pgbouncer-setup.sh": {
+      "executable": false,
+      "sha256": "d2e2d158c5bfd7f31569aac231e62318b4c50194d810fdc8cc1b2acd82cadf8f"
+    },
+    "charts/postgresql/scripts/postgres-pre-setup.sh": {
+      "executable": false,
+      "sha256": "e5463e336b5b4e4dbcd7e4a1f4e10d827a2e4d719d415054b258a5eaa579ea27"
+    },
+    "charts/postgresql/scripts/postgres-setup.sh": {
+      "executable": false,
+      "sha256": "3a39b3803eb62cf1e705f8264eb2c8ff875e15b12a4d76ac144c5ae978906195"
+    },
+    "charts/postgresql/scripts/reload_patroni_config.sh": {
+      "executable": false,
+      "sha256": "0d650bd3955d0c084b14fccdeb4c91e0cb09da7fc91bd6881893c53541eefcef"
+    },
+    "charts/postgresql/scripts/switchover.sh": {
+      "executable": false,
+      "sha256": "76e2d8a88e297e787f3dc8bfe22bf029ff8975466f60fb21e2ad08f34b05cc85"
+    },
+    "charts/postgresql/scripts/wal-g-wal-archive.sh": {
+      "executable": false,
+      "sha256": "c91890954ad2757126cab4f5aa28bec90724c3320ecab7d6211e3af0a149d018"
+    },
+    "charts/postgresql/scripts/wal-g-wal-restore.sh": {
+      "executable": false,
+      "sha256": "0d768eeeaff6cfc80d5c07c9e3a3e528c065b9884aade31a5828f98ad391d58d"
+    },
+    "charts/postgresql/templates/NOTES.txt": {
+      "executable": false,
+      "sha256": "9655aa6971da5a7ab1f119601888e10aeb1a379d48a54c54fac46636ae0b2679"
+    },
+    "charts/postgresql/templates/_helpers.tpl": {
+      "executable": false,
+      "sha256": "aed405fbdd3fe3fb3d0c8b16db50867455b2bb126d86a341e014ac1cb0072a89"
+    },
+    "charts/postgresql/templates/_tplvalues.tpl": {
+      "executable": false,
+      "sha256": "8e86d28350dabcc4ea22132bf69a3d7b9f9e1621855208c707af5ead49ce5099"
+    },
+    "charts/postgresql/templates/actionset-pgbasebackup.yaml": {
+      "executable": false,
+      "sha256": "9d6d02464a43a426979d8b3d8bb1e94b441a1977cf9eaaf69f15653fe5f167ef"
+    },
+    "charts/postgresql/templates/actionset-postgresql-pitr.yaml": {
+      "executable": false,
+      "sha256": "1e9b1176186f22944dd615c3c5d3e425f422557dee949a975cc3985e89d70bb5"
+    },
+    "charts/postgresql/templates/actionset-wal-g-incremental.yaml": {
+      "executable": false,
+      "sha256": "fabc340098e0d06fa03ba45858f4f927cf7b9e581fde544e28ac86f90e22f979"
+    },
+    "charts/postgresql/templates/actionset-wal-g-pitr.yaml": {
+      "executable": false,
+      "sha256": "c6b3522b0a71415bc10eb4bad9a1bf6f7c20339f9cb414bef721d668db03e7da"
+    },
+    "charts/postgresql/templates/actionset-wal-g.yaml": {
+      "executable": false,
+      "sha256": "8d09d7f75149f2dbbf6a0c6cc1eb2b57a1c482a62febef382ca733f92e2214b1"
+    },
+    "charts/postgresql/templates/backuppolicytemplate.yaml": {
+      "executable": false,
+      "sha256": "e0550e0b5c1bf883542a82b838e9af2d4f5be470677d100dae0ecdd0b3c28cd1"
+    },
+    "charts/postgresql/templates/clusterdefinition.yaml": {
+      "executable": false,
+      "sha256": "cd857fbd26177d94d111f214cf6d32e149bf654b870af86dda73924f81a0324c"
+    },
+    "charts/postgresql/templates/cmpd.yaml": {
+      "executable": false,
+      "sha256": "521deb8c37181c325bba04a9948d5baf5bb2c62e35b749274eb14789b35d08b2"
+    },
+    "charts/postgresql/templates/cmpv.yaml": {
+      "executable": false,
+      "sha256": "2091ae42ed0a0a560f10189f3ddd3b8c0d6ecc17d7a99031580a74f6fd62b1cb"
+    },
+    "charts/postgresql/templates/configmap.yaml": {
+      "executable": false,
+      "sha256": "3e3e332b8e80bbe0ec454bbf3813f004665c6a5c52356d5d4d2e9589afbfdbf9"
+    },
+    "charts/postgresql/templates/metrics-configmap.yaml": {
+      "executable": false,
+      "sha256": "92611889bbeda679720c49926237910df19a7263289b103fc1a367f38d67fe24"
+    },
+    "charts/postgresql/templates/paramsdef-patroni.yaml": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "charts/postgresql/templates/paramsdef.yaml": {
+      "executable": false,
+      "sha256": "235c64e504ace6c937c133c503940d4a619e74b0f922bafdf1bb46ccc43e8f3e"
+    },
+    "charts/postgresql/templates/patroni-reload.yaml": {
+      "executable": false,
+      "sha256": "164226552eed5e92d22cccd72652508888aa44e003755238ecfefd020514abfc"
+    },
+    "charts/postgresql/templates/pcr.yaml": {
+      "executable": false,
+      "sha256": "ed3f85ba64c099cf5633d9380c2135b0c4546c4cd4e84e7c0cbc14c5bf8e4156"
+    },
+    "charts/postgresql/templates/pgbouncer-configmap.yaml": {
+      "executable": false,
+      "sha256": "9375ae4b12f8fad88bf55e7fea24dbee2ae82e86542d0ef206fc1fdacf2c4af2"
+    },
+    "charts/postgresql/templates/scripts.yaml": {
+      "executable": false,
+      "sha256": "1a7b2341555f15ee51015628bcf77b74351abb033a76f9433f6cca4921e97593"
+    },
+    "charts/postgresql/templates/update_standby_config.yaml": {
+      "executable": false,
+      "sha256": "985a77806c5615e739d2484b945350a139d0a729bf96a36ccd3db0d3c33dc7b6"
+    },
+    "charts/postgresql/values-talos-dev.yaml": {
+      "executable": false,
+      "sha256": "a3019d13d8f49d4ea10882a59a28319139bed0cc7d7bde8aaf4a4387e153a85b"
+    },
+    "charts/postgresql/values.yaml": {
+      "executable": false,
+      "sha256": "608ca8d4b5c5616d6cf9a1ec13a3a60e870b5a4d1cf874e30af921c50b16ecb6"
+    }
+  },
+  "schema": 1
+}

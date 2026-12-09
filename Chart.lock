@@ -1,0 +1,15 @@
+dependencies:
+- name: kubeblocks
+  repository: ""
+  version: 1.0.3-dbaas.1
+- name: postgresql
+  repository: ""
+  version: 1.0.2
+- name: dbaas-control-plane
+  repository: ""
+  version: 0.1.1
+- name: cluster-worker
+  repository: ""
+  version: 0.1.1-dbaas.1
+digest: sha256:e331d6b64b19d0750938db6128d92448db2348526937e455b65d94cb24ed598e
+generated: "2026-12-09T03:30:00.919661083Z"

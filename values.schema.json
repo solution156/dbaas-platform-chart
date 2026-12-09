@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["features", "controlPlane", "kubeblocks"],
+  "properties": {
+    "features": {
+      "type": "object", "additionalProperties": false,
+      "required": ["operator", "postgresql", "api", "worker"],
+      "properties": {
+        "operator": {"const": true}, "postgresql": {"const": true},
+        "api": {"type": "boolean"}, "worker": {"type": "boolean"}
+      },
+      "oneOf": [
+        {"properties": {"api": {"const": false}, "worker": {"const": false}}},
+        {"properties": {"api": {"const": true}, "worker": {"const": true}}}
+      ]
+    },
+    "kubeblocks": {"type": "object", "required": ["autoInstalledAddons"], "properties": {"autoInstalledAddons": {"type": "array", "maxItems": 0}}},
+    "controlPlane": {"type": "object", "required": ["worker"], "properties": {"worker": {"type": "object", "required": ["enabled"], "properties": {"enabled": {"const": false}}}}}
+  }
+}

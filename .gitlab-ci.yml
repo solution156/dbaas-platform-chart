@@ -1,0 +1,54 @@
+# The runner image must be independently approved and provide Helm 3, Python 3 and PyYAML.
+# Candidate inputs must come from a protected, environment-owned source, not fixtures/.
+stages: [verify, candidate, package]
+
+fixture-contract:
+  stage: verify
+  image: "$DBAAS_HELM_QA_IMAGE"
+  script:
+    - python3 -B -m unittest discover -s ci -p 'test_materialize_contract.py' -v
+    - export QA_CHART_DIR="$(mktemp -d)/chart"
+    - python3 -B ci/materialize.py --output "$QA_CHART_DIR"
+    - cd "$QA_CHART_DIR"
+    - python3 -B -m unittest discover -s ci -p 'test_*.py' -v
+    - python3 -B ci/validate.py
+    - helm package . --destination "$(dirname "$QA_CHART_DIR")"
+
+candidate-contract:
+  stage: candidate
+  image: "$DBAAS_HELM_QA_IMAGE"
+  script:
+    - export QA_CHART_DIR="$(mktemp -d)/chart"
+    - python3 -B ci/materialize.py --output "$QA_CHART_DIR"
+    - cd "$QA_CHART_DIR"
+    - >-
+      python3 -B ci/candidate.py
+      --profile "${CANDIDATE_PROFILE:-runtime-only}"
+      --values "${CANDIDATE_VALUES:-}"
+      --bom "${CANDIDATE_BOM:-}"
+      --approved-bom-sha256 "${APPROVED_BOM_SHA256:-}"
+
+# Produces a review-only artifact. No publish, promotion or GitOps trigger.
+# Site trust, receipt verification, signatures and Harbor read-back remain BLOCKED.
+package-review:
+  stage: package
+  image: "$DBAAS_HELM_QA_IMAGE"
+  needs: ["candidate-contract"]
+  rules:
+    - if: '$CI_COMMIT_REF_PROTECTED == "true"'
+      when: manual
+    - when: never
+  script:
+    - export QA_CHART_DIR="$(mktemp -d)/chart"
+    - python3 -B ci/materialize.py --output "$QA_CHART_DIR"
+    - cd "$QA_CHART_DIR"
+    - >-
+      python3 -B ci/package_candidate.py
+      --profile "${CANDIDATE_PROFILE:-runtime-only}"
+      --values "${CANDIDATE_VALUES:-}"
+      --bom "${CANDIDATE_BOM:-}"
+      --approved-bom-sha256 "${APPROVED_BOM_SHA256:-}"
+      --output "$CI_PROJECT_DIR/package-review"
+  artifacts:
+    paths: [package-review/]
+    expire_in: 1 week

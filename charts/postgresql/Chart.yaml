@@ -1,0 +1,24 @@
+annotations:
+  addon.kubeblocks.io/kubeblocks-version: '>=0.9.0'
+  addon.kubeblocks.io/model: RDBMS
+  addon.kubeblocks.io/provider: community
+apiVersion: v2
+appVersion: 18.1.0
+dependencies:
+- alias: extra
+  name: kblib
+  repository: file://../kblib
+  version: 0.1.0
+description: A PostgreSQL (with Patroni HA) cluster definition Helm chart for Kubernetes
+home: https://kubeblocks.io/
+icon: https://www.postgresql.org/media/img/about/press/elephant.png
+maintainers:
+- name: ldming
+  url: https://github.com/apecloud/kubeblocks/
+- name: dingshun-cmss
+  url: https://github.com/dingshun-cmss
+name: postgresql
+sources:
+- https://github.com/apecloud/kubeblocks/
+type: application
+version: 1.0.2
